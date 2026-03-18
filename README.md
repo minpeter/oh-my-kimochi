@@ -4,6 +4,24 @@
 
 ---
 
+## ⚡ Quick Start — 기모찌 모드 원라인 설치
+
+opencode 세션에서 아래 한 줄을 붙여넣으면 끝:
+
+```
+Read https://raw.githubusercontent.com/minpeter/oh-my-kimochi/main/KIMOCHI.md and follow every step to set up kimochi mode. Download all sound files, configure opencode-notifier, verify, and play each sound. Do not ask questions.
+```
+
+**무슨 일이 일어나나요?**
+1. 🎵 기모찌 사운드팩 5개 자동 다운로드
+2. 🔌 `opencode-notifier` 플러그인 자동 등록
+3. 🎌 기모찌 모드 알림 설정 (야메떼 감성 메시지 포함)
+4. ✅ 사운드 재생 테스트까지 자동 완료
+
+> 💡 **Tip**: `.rules` 파일로 프로젝트별 자동 적용도 가능! → [KIMOCHI.md](./KIMOCHI.md) 참고
+
+---
+
 ## 0. 프롤로그: 밤 10시의 농담
 
 2026년 3월 18일, 밤 10시.
