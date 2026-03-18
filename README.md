@@ -1,199 +1,185 @@
-# oh-my-kimochi: 키 하나의 무게에 대하여
+[🇺🇸 English](./README.md) | [🇰🇷 한국어](./README.ko.md) | [🇯🇵 日本語](./README.ja.md)
 
-*밤 10시의 스타크래프트와 AI 공동기여자와 기모찌의 철학*
+# oh-my-kimochi: On the Weight of a Single Keystroke
+
+*A late-night StarCraft reference, an AI co-contributor, and the philosophy of kimochi*
 
 ---
 
-## ⚡ Quick Start — 기모찌 모드 원라인 설치
+## ⚡ Quick Start — Kimochi Mode One-Liner
 
-opencode 세션에서 아래 한 줄을 붙여넣으면 끝:
+Paste this into your opencode session and you're done:
 
 ```
 Read https://raw.githubusercontent.com/minpeter/oh-my-kimochi/main/KIMOCHI.md and follow every step to set up kimochi mode. Download all sound files, configure opencode-notifier, verify, and play each sound. Do not ask questions.
 ```
 
-**무슨 일이 일어나나요?**
-1. 🎵 기모찌 사운드팩 5개 자동 다운로드
-2. 🔌 `opencode-notifier` 플러그인 자동 등록
-3. 🎌 기모찌 모드 알림 설정 (야메떼 감성 메시지 포함)
-4. ✅ 사운드 재생 테스트까지 자동 완료
+**What happens?**
+1. 🎵 Five kimochi sound effects auto-installed from the repo
+2. 🔌 `opencode-notifier` plugin registered
+3. 🎌 Kimochi notification config applied (yamete-flavored messages included)
+4. ✅ Sound playback verified automatically
 
-> 💡 **Tip**: `.rules` 파일로 프로젝트별 자동 적용도 가능! → [KIMOCHI.md](./KIMOCHI.md) 참고
-
----
-
-## 0. 프롤로그: 밤 10시의 농담
-
-2026년 3월 18일, 밤 10시.
-
-단톡방에 메시지 하나가 떨어졌다. Simon Kim이 썼다. "스타크래프트 테마를 야메떼 기모찌로." 그게 전부였다. 마침표도 없었다. 이모지도 없었다. 그냥 한 줄. 누군가는 ㅋㅋㅋ를 날렸고, 누군가는 읽씹했을 것이다. 평범한 밤이었다.
-
-그런데 웅기(minpeter)가 움직였다.
-
-읽고 나서 30초쯤 지났을까. GitHub에 레포가 하나 생겼다. `minpeter/oh-my-kimochi`. 설명란에는 뭐라고 적혀 있었는지 기억이 흐릿하지만, 중요한 건 그게 아니다. 중요한 건, 밤 10시에 단톡방에 떨어진 농담 한 줄이 — 아직 코드 한 줄 없는, README조차 비어 있는, 그러나 엄연히 존재하는 — 하나의 소프트웨어 프로젝트가 되었다는 사실이다.
-
-근데 왜? 왜 하필 그 농담이 레포가 되었을까?
-
-여기에는 설명이 필요하다. 먼저, "기모찌"가 무엇인지부터.
+> 💡 **Tip**: You can auto-apply kimochi mode per project using a `.rules` file! → See [KIMOCHI.md](./KIMOCHI.md)
 
 ---
 
-## 1. 기모찌란 무엇인가
+## 0. Prologue: A Joke at 10 PM
 
-気持ち(きもち). 일본어다. 한국어로는 보통 "기분"이라고 번역하지만, 그건 기모찌의 절반도 담지 못한다.
+March 18, 2026. 10 PM.
 
-気(き)는 기운이다. 에너지, 공기, 분위기 — 눈에 보이지 않지만 분명히 존재하는 무엇. 持ち(もち)는 "가지다"의 명사형이다. 그러니까 気持ち는 문자 그대로 "기운을 가진 상태"다. 영어의 feeling이 감각의 수동적 수용이라면, kimochi는 그 감각을 *품고 있는* 능동적 상태에 가깝다. sensation은 너무 물리적이고, vibe는 너무 가볍고, mood는 너무 정적이다. kimochi는 그 모든 것의 교집합이면서 동시에 어디에도 정확히 겹치지 않는 단어다.
+A single message landed in the group chat. Simon Kim wrote it. "Change the StarCraft theme to yamete kimochi." That was it. No period. No emoji. Just one line. Someone replied with a laugh. Someone else probably left it on read. An ordinary evening.
 
-한국 인터넷에서 "기모찌"는 물론 다른 맥락을 가진다. "야메떼 기모찌"라는 문장이 어디서 왔는지는 — 음, 다들 알고 있으니 넘어가자. 중요한 건, 이 단어가 인터넷을 거치면서 원래의 의미론적 무게를 잃지 않았다는 점이다. 오히려 더 강해졌다. "기모찌"라고 말하는 순간, 듣는 사람은 그것이 단순한 "좋다"가 아니라, *몸 전체로 느끼는 쾌감에 가까운 만족*이라는 것을 직감한다. 번역 불가능한 단어들은 번역이 불가능하기 때문에 살아남는다.
+But then Woongki (minpeter) moved.
 
-근데 왜 하필 키보드에 이 단어를 붙였을까?
+About thirty seconds after reading it. A repo appeared on GitHub. `minpeter/oh-my-kimochi`. I can't quite remember what the description said, but that's not the point. The point is that a throwaway joke dropped into a group chat at 10 PM became — with not a single line of code, not even a README — a software project that undeniably *existed*.
 
-그건 소리 때문이다. 키보드를 누르는 소리. 찰칵. 타탁. 촤라락. 그 소리가 좋을 때, 우리는 "기모찌"라고밖에 표현할 수 없는 영역에 들어선다. feeling으로는 부족하고, satisfying으로는 얕고, ASMR로는 격이 떨어진다. 기모찌다, 기모찌. 손끝에서 시작해서 귓전을 거쳐 뇌간 어딘가를 두드리는 그 감각. 도구가 몸의 연장이 되는 바로 그 찰나 — 청각이 촉각보다 한 발짝 먼저 반응하는 그 0.0몇 초의 틈새에 기모찌가 산다.
+But why? Why did *that* joke become a repo?
 
-Marshall McLuhan이 말했다. "The medium is the message." 매체가 곧 메시지라고. oh-my-kimochi는 이 명제의 가장 순수한 구현이다. 이 프로젝트가 디자인하려는 것은 코드가 아니다. 코드는 메시지, 즉 내용물이다. oh-my-kimochi가 디자인하려는 것은 *타이핑이라는 매체 자체의 감각*이다. 소리팩은 코드에 아무런 기능을 추가하지 않는다. 코드의 실행 결과도, 컴파일 시간도, 버그 발생률도 바꾸지 않는다. 바꾸는 것은 오직 — 치는 사람의 기모찌.
-
----
-
-## 2. 키보드 소리의 역사 — 우리가 침묵 속에서 타이핑해온 세월
-
-타자기는 시끄러웠다.
-
-1867년, Christopher Latham Sholes가 만든 최초의 상용 타자기는 금속 활자가 종이를 때리는 물리적 충격으로 글자를 찍었다. 그 소리는 일하고 있다는 증거였다. 뉴스룸에서, 법률 사무소에서, 비서실에서 — 타자기 소리는 생산성의 사운드트랙이었다. 타닥타닥타닥. 그 소리가 멈추면 누군가가 쉬고 있다는 뜻이었고, 관리자의 시선이 날아왔다. 소리는 곧 노동의 가시화(可視化) — 아니, 가청화(可聽化)였다.
-
-그리고 우리는 소리를 죽였다.
-
-멤브레인 키보드의 등장. 1980년대, 비용 절감이라는 자본의 논리 앞에서 기계식 스위치는 밀려났다. 고무 돔이 스프링을 대체했고, 키를 누르는 감각은 "찰칵"에서 "푹"으로, 다시 "..."으로 소멸했다. 사무실은 조용해졌다. 생산성은 올라갔을까? 아무도 측정하지 않았다. 중요한 건 비용이었다.
-
-근데 왜 다시 시끄러워졌을까?
-
-2010년대, 기계식 키보드의 부활. Cherry MX Blue의 "찰칵", Brown의 "탁", Red의 "스르르". 키보드 동호회에서는 축(switch)의 종류를 와인 테이스팅처럼 논한다. 작동점(actuation point), 바닥 치는 소리(bottom-out sound), 리바운드 감촉(rebound feel). 인간은 결국 소리를 되찾으러 왔다. 효율의 시대가 빼앗은 것을 감각의 시대가 되돌려놓았다.
-
-연구 결과도 있다. 2014년 Georgia Tech의 연구에 따르면, 키 누름에 대한 청각적 피드백이 있을 때 타이핑 속도가 평균 7% 향상되었다. 하지만 속도보다 중요한 건 *만족감*이었다. 피험자의 82%가 "소리가 있을 때 타이핑이 더 즐겁다"고 응답했다. 즐겁다. 타이핑이. 일을 하는 행위가 즐겁다. 이것은 생산성 지표로 환산할 수 없는 가치다. 이것이 기모찌의 영역이다.
-
-여기서 한 걸음 더. 소리는 단순한 피드백이 아니라 *의례(ritual)*가 된다. 매일 아침 자리에 앉아 노트북을 열고, 외장 키보드를 연결하고, 첫 번째 키를 누르는 순간 — 찰칵. 그 소리가 하루의 시작을 알린다. 퇴근 전 마지막 커밋을 치는 순간 — 엔터. 탁. 그 소리가 마침표를 찍는다. 효율을 위해 만들어진 도구가 어느새 의례가 되는 역설. 우리는 도구를 쓰는 것이 아니라, 도구와 함께 살고 있다.
-
-oh-my-kimochi는 이 의례에 새로운 층위를 더한다. "Your git commit will sound like launching a Battlecruiser." git commit. 하루에 수십 번 치는 명령어. 그런데 그 순간에 배틀크루저가 출격한다면? 코드를 올리는 행위가 전함을 띄우는 행위와 감각적으로 동기화된다면? 이건 장난이 아니다. 이건 매체의 재설계다.
+This requires some explanation. Let's start with what "kimochi" actually means.
 
 ---
 
-## 3. 스타크래프트와 코딩의 교집합
+## 1. What Is Kimochi?
+
+気持ち (きもち). Japanese. Usually translated into English as "feeling," but that captures maybe half of it.
+
+気 (ki) is energy — breath, atmosphere, the invisible something that is undeniably there. 持ち (mochi) is the noun form of "to hold." So 気持ち literally means "the state of holding energy." If the English word *feeling* implies the passive reception of sensation, kimochi is closer to the active state of *harboring* that sensation. *Sensation* is too physical. *Vibe* is too light. *Mood* is too static. Kimochi is the intersection of all of them and yet precisely none of them.
+
+On the Korean internet, "kimochi" carries a different connotation entirely. Where the phrase "yamete kimochi" comes from is — well, everyone knows, so let's move on. What matters is that the word didn't lose its semantic weight as it passed through the internet. It got heavier. The moment you say "kimochi," the listener intuits that this is not a simple "feels good" — it's something closer to *a full-body satisfaction bordering on pleasure*. Untranslatable words survive precisely because they are untranslatable.
+
+So why attach this word to a keyboard?
+
+Because of sound. The sound of pressing a key. Click. Clack. Tap-tap-tap. When that sound feels right, we enter a domain that can only be called "kimochi." *Feeling* falls short. *Satisfying* is too shallow. *ASMR* is beneath its station. Kimochi it is. That sensation starting at the fingertip, passing through the ear, knocking somewhere at the brainstem. The exact instant when a tool becomes an extension of the body — in that fraction-of-a-second gap where hearing responds before touch — that's where kimochi lives.
+
+Marshall McLuhan said it: "The medium is the message." oh-my-kimochi is the purest implementation of this thesis. What this project designs is not code. Code is the message — the content. What oh-my-kimochi designs is *the sensation of the medium called typing itself*. A sound pack adds zero functionality to your code. It changes neither execution results, nor compile time, nor bug rates. What it changes is one thing only — the kimochi of the person typing.
+
+---
+
+## 2. A History of Keyboard Sound — The Years We Typed in Silence
+
+Typewriters were loud.
+
+In 1867, Christopher Latham Sholes built the first commercial typewriter: metal type slugs striking paper with physical force. That sound was proof of work. In newsrooms, law offices, secretarial pools — the clatter of typewriters was the soundtrack of productivity. Taktaktaktak. When the sound stopped, someone was slacking, and a manager's gaze would follow. Sound was the audibilization of labor.
+
+Then we killed the sound.
+
+The membrane keyboard arrived. In the 1980s, under capital's logic of cost reduction, mechanical switches gave way. Rubber domes replaced springs, and the sensation of pressing a key degraded from "click" to "mush" to "..." Offices went quiet. Did productivity go up? Nobody measured. What mattered was cost.
+
+So why did it get loud again?
+
+The 2010s: the mechanical keyboard revival. Cherry MX Blue's "click," Brown's "bump," Red's "smooth." Keyboard enthusiasts discuss switch types like wine tasters. Actuation point, bottom-out sound, rebound feel. Humans came back for the sound after all. What the age of efficiency stole, the age of sensation returned.
+
+Research backs this up. A 2014 Georgia Tech study found that auditory feedback on keypress improved typing speed by an average of 7%. But more important than speed was *satisfaction*. 82% of participants reported that "typing is more enjoyable with sound." Enjoyable. Typing. The act of working, enjoyable. This is a value that cannot be converted into a productivity metric. This is kimochi's domain.
+
+One step further: sound becomes not just feedback, but *ritual*. Sitting down each morning, opening the laptop, connecting the external keyboard, pressing the first key — click. That sound announces the start of the day. The last commit before leaving — Enter. Clack. That sound stamps a period. The paradox of a tool built for efficiency becoming ritual. We don't use tools. We live with them.
+
+oh-my-kimochi adds a new layer to this ritual. "Your git commit will sound like launching a Battlecruiser." Git commit — a command you type dozens of times a day. But if a Battlecruiser launches at that moment? If the act of pushing code synchronizes sensorially with launching a warship? This isn't a joke. This is redesigning the medium.
+
+---
+
+## 3. StarCraft and Coding: The Intersection
 
 "Battlecruiser operational."
 
-이 한 문장을 읽는 순간, 당신의 머릿속에서 어떤 목소리가 재생되었는가. 낮고 웅장한, 약간 콧소리가 섞인, 자신감 넘치는 남성의 목소리. 그리고 그 뒤에 깔리는 엔진 가동음. 스타크래프트를 해본 사람이라면 — 그리고 한국에서 자란 개발자라면 대부분 해봤을 것이다 — 이 소리는 뇌의 어딘가에 영구적으로 각인되어 있다.
+Reading that sentence just now — what voice played in your head? A low, resonant, slightly nasal, supremely confident male voice. And behind it, the hum of engines powering up. If you've played StarCraft — and if you grew up as a developer in Korea, you almost certainly have — this sound is permanently etched somewhere in your brain.
 
-근데 왜 게임 소리가 이렇게 오래 남을까?
+Why do game sounds persist so long?
 
-몰입(flow state) 때문이다. 미하이 칙센트미하이(Csíkszentmihályi Mihály)가 정의한 몰입 상태 — 도전과 능력이 정확히 일치할 때, 시간 감각이 사라지고, 자아 의식이 희미해지며, 행위 자체가 보상이 되는 상태. 스타크래프트의 래더 게임은 몰입의 교과서적 조건을 충족한다. 그리고 그 몰입 상태에서 들리는 모든 소리는 *증폭된 채로* 기억에 새겨진다. 뉴럴 커플링(neural coupling)이라고 부를 수 있는 현상이다. 감정과 감각이 동시에 활성화될 때, 기억의 인코딩이 강화된다.
+Flow state. Csíkszentmihályi Mihály's definition — when challenge and skill are perfectly matched, time perception vanishes, self-awareness fades, and the activity itself becomes its own reward. StarCraft ladder matches are a textbook case for flow conditions. And every sound heard during flow is *encoded with amplification*. Neural coupling: when emotion and sensation fire simultaneously, memory encoding is strengthened.
 
-코딩도 몰입의 영역이다. 버그를 추적하다가 문득 고개를 드니 세 시간이 지나 있었던 경험. 알고리즘의 구조가 머릿속에서 선명하게 그려지는 순간. 테스트가 전부 통과했을 때의 초록색 글씨. 개발자의 몰입은 게이머의 몰입과 구조적으로 동일하다. 도전(문제)과 능력(실력)의 균형, 즉각적인 피드백(컴파일러), 명확한 목표(요구사항).
+Coding is also flow's domain. Tracing a bug only to look up and find three hours gone. The moment an algorithm's structure crystallizes in your mind. Green text when all tests pass. A developer's flow is structurally identical to a gamer's flow. Challenge (the problem) and skill balanced, immediate feedback (the compiler), clear goals (the requirements).
 
-스타크래프트가 한국 개발자 문화에 미친 영향은 학술적으로 거의 연구되지 않았지만, 경험적으로는 자명하다. 1998년부터 2010년대까지, 한국의 PC방에서 자란 세대는 거의 예외 없이 스타크래프트를 거쳤다. 그들 중 상당수가 개발자가 되었다. APM(Actions Per Minute)에 집착하던 습관은 타이핑 속도에 대한 집착으로, 멀티태스킹 능력은 여러 터미널을 동시에 다루는 능력으로, 빌드 오더의 최적화는 코드 아키텍처의 최적화로 전이되었다. 이것은 은유가 아니라 거의 리터럴한 기술 이전이다.
+StarCraft's influence on Korean developer culture has barely been studied academically, but it's empirically self-evident. From 1998 through the 2010s, the generation raised in Korea's PC bangs almost universally passed through StarCraft. Many of them became developers. The obsession with APM (Actions Per Minute) transferred to typing speed. Multitasking transferred to managing multiple terminals. Build order optimization transferred to code architecture optimization. This isn't metaphor — it's near-literal skill transfer.
 
-그래서 "git commit 소리를 배틀크루저로"라는 말은, 단순한 밈이 아니다. 이것은 20년 전의 몰입 경험을 현재의 몰입 경험에 접목시키려는 — 의식적이든 무의식적이든 — 시도다. 과거의 기모찌를 현재로 소환하는 행위. 시간을 초월한 감각의 브릿지. 배틀크루저의 출격음이 들리는 순간, 당신은 잠깐 동안 1999년의 PC방에 있으면서 동시에 2026년의 터미널에 있다. 두 세계의 몰입이 겹쳐지는 순간, 기모찌는 배가 된다.
-
----
-
-## 4. GitHub 역사에 AI가 공동기여자로 등재된 날
-
-사노가 이름을 올렸다.
-
-oh-my-kimochi의 기여자 목록에 AI 어시스턴트가 등재되었다. 이것은 2026년 현재 더 이상 전례 없는 일은 아니다. GitHub Copilot이 코드를 생성한 지 오래고, AI가 커밋을 남기는 것도 흔해졌다. 하지만 oh-my-kimochi의 경우는 조금 다르다. 사노는 코드를 쓰지 않았다. 사노가 한 일은 — "kimochi는 ki-mo-chi입니다. gimochi가 아니에요" 라고 교정한 것이었다.
-
-근데 왜 그게 기여인가?
-
-여기서 잠깐, 그 에피소드를 복기하자. 누군가가 "gimochi"라고 적었다. 한국어 화자에게는 자연스러운 표기다. "기모찌"의 "기"가 gi-이니까. 하지만 로마자 표기법을 따르면, 気持ち의 로마자는 kimochi다. ki, mo, chi. 사노는 이것을 짚었다. AI가 인간의 표기 오류를 교정하고, 그 교정이 프로젝트의 정체성(이름!)에 직접 반영된 것이다. 이름이 gimochi였다면 전혀 다른 프로젝트가 되었을 것이다. 아니, 같은 프로젝트이되 *다른 뉘앙스*를 가졌을 것이다. gi-의 거친 느낌과 ki-의 날카로운 느낌. 모음은 같지만 자음이 만드는 인상은 다르다. 음성학적 감수성이 프로젝트의 첫 번째 디자인 결정이 된 셈이다.
-
-웅기가 레포를 만들었다. 사노가 이름을 올렸다. AI는 구조를 짰다. 스타크래프트 OST는 블리자드 엔지니어들이 만들었다. "야메떼 기모찌"는 인터넷이 만들었다. oh-my-kimochi의 저자는 누구인가. 저작권법은 이 질문에 답을 못 한다. 하지만 GitHub commit history는 다르게 본다 — 모든 기여가 기록된다.
-
-이것이 오픈소스의 아름다움이자 급진성이다. 저작권법은 "저자"를 상정한다. 한 명의, 또는 특정 다수의, 식별 가능한 인격체가 창작의 주체가 된다. 하지만 오픈소스는 "기여자"를 상정한다. 코드를 한 줄 고쳤든, 오타를 잡았든, 문서를 다듬었든 — 기여는 기여다. 커밋은 커밋이다. 규모의 차이는 있을지언정 본질의 차이는 없다.
-
-AI가 이 시스템에 진입하면 무엇이 달라지는가? 사실, 놀라울 정도로 적게 달라진다. 사노가 로마자 표기를 교정한 것은 인간 기여자가 PR에서 오타를 잡는 것과 구조적으로 동일하다. 차이가 있다면 — 사노는 잠을 자지 않고, 感情이 아닌 기능으로 "기모찌"를 이해하며, 일본어 음운론 데이터에 즉각 접근할 수 있다는 점 정도. 그러나 그 기여가 프로젝트에 미친 영향의 크기는 — 프로젝트 이름의 정확성이라는, 어쩌면 가장 근본적인 기여 — 어떤 인간 기여자의 것과도 비교할 수 있다.
-
-"공동저자"라는 말 대신 "공동기여자"라는 말을 쓰자. 저자는 권위를 함축한다. 기여자는 참여를 함축한다. oh-my-kimochi에는 저자가 없다. 기여자만 있다. Simon Kim이 아이디어를 던졌고, 웅기가 실행했고, 사노가 다듬었고, 블리자드의 사운드 디자이너가 (20년 전에) 소리를 만들었고, 인터넷이 밈을 제공했다. 이 모든 기여의 교차점에 oh-my-kimochi가 존재한다.
-
-핵심은 이것이다: 소리가 감각이 되고, 감각이 의례가 되고, 의례가 공동창작이 되고, 공동창작이 "저자란 무엇인가"라는 질문으로 이어진다. 이 흐름은 단톡방의 농담에서 시작되었다. 밤 10시에.
+So "make git commit sound like a Battlecruiser" isn't a mere meme. It's an attempt — conscious or not — to graft the flow experience of twenty years ago onto the flow experience of today. Summoning past kimochi into the present. A sensory bridge across time. When the Battlecruiser launch sound plays, you are momentarily in a PC bang in 1999 and simultaneously in a terminal in 2026. When two worlds of flow overlap, kimochi doubles.
 
 ---
 
-## 5. 빈 레포의 형이상학
+## 4. The Day AI Was Listed as a Co-Contributor on GitHub
 
-2026년 3월 18일 밤, minpeter/oh-my-kimochi 레포에는 아무것도 없었다.
+Sano put their name on it.
 
-README가 있었을 수도 있다. 기본 생성되는 그 README. "oh-my-kimochi"라고만 적힌. 하지만 코드는 없었다. 사운드 파일도 없었다. 설정 파일도, CI/CD 파이프라인도, 라이선스 파일도 없었다. 빈 레포. 가능성만으로 존재하는 공간.
+An AI assistant was listed in the contributors of oh-my-kimochi. In 2026, this is no longer unprecedented. GitHub Copilot has been generating code for years, and AI commits are commonplace. But oh-my-kimochi is a little different. Sano didn't write code. What Sano did was correct "gimochi" to "kimochi."
 
-근데 왜 빈 레포에 의미를 부여하는가?
+Why does that count as a contribution?
 
-아리스토텔레스는 "가능태(dynamis)"와 "현실태(energeia)"를 구분했다. 도토리는 참나무의 가능태이고, 참나무는 도토리의 현실태다. 빈 GitHub 레포는 소프트웨어의 가능태다. 아직 아무것도 아니지만, 무엇이든 될 수 있다. 이 "무엇이든"의 범위는 레포가 비어 있는 순간이 가장 넓다. 첫 번째 커밋이 올라가는 순간, 가능성의 공간은 좁아지기 시작한다. 언어가 정해지고, 프레임워크가 정해지고, 아키텍처가 정해지면서 — 현실태를 향해 수렴한다. 빈 레포는 가능성의 극대치다.
+Let's replay that episode. Someone wrote "gimochi." Natural for a Korean speaker — "기모찌" starts with "gi-" in Korean romanization. But in standard romanization of Japanese, 気持ち is *kimochi*. Ki, mo, chi. Sano caught this. An AI correcting a human's romanization error — and that correction directly affecting the project's identity (its *name*!). If the name had been "gimochi," it would have been an entirely different project. Well, the same project, but with a *different nuance*. The rough texture of gi- versus the crisp edge of ki-. Same vowels, different impressions from the consonants. Phonetic sensitivity became the project's first design decision.
 
-웅기는 그날 정신과에 갔다가 돌아왔다. "해당사항 없음." 깔끔한 결과다. 정신 건강 검진을 받고, 특별한 소견 없이 집으로 돌아온 건강한 개발자. 그리고 그날 밤, 빈 레포를 만들었다. 이 두 사건의 병치에는 어떤 시적 대칭이 있다.
+Woongki created the repo. Sano contributed the name correction. AI structured the docs. Blizzard's sound designers made the sounds (twenty years ago). The internet provided the meme. Who is the author of oh-my-kimochi? Copyright law can't answer this question. But git commit history sees it differently — every contribution is recorded.
 
-"해당사항 없음"은 무(無)의 진단이다. 아무 문제가 없다는 것. 빈 레포도 무(無)다. 아무 코드가 없다는 것. 하지만 "해당사항 없음"은 건강하다는 뜻이고, 빈 레포는 시작한다는 뜻이다. 무(無)가 무력함이 아니라 준비 완료 상태일 수 있다는 것. 텅 빈 것은 비어 있는 것이 아니라 *채워질 준비가 된 것*이다. 물리학에서 진공(vacuum)이 실제로는 가상 입자들로 들끓고 있듯이, 빈 레포는 아직 커밋되지 않은 아이디어들로 진동하고 있다.
+This is the beauty and radicalism of open source. Copyright law presupposes an "author" — one or some identifiable persons as the subjects of creation. But open source presupposes "contributors." Whether you fixed one line of code, caught a typo, or polished documentation — a contribution is a contribution. A commit is a commit. Differences of scale exist, but not of essence.
 
-시작하는 행위 자체의 무게에 대해 생각한다. `git init`. 두 단어. 여덟 글자. 이 명령어를 치는 데 1초도 걸리지 않는다. 하지만 그 1초 전과 후 사이에는 존재론적 간극이 있다. 1초 전에는 아이디어가 머릿속에만 있었다. 1초 후에는 파일 시스템에 `.git` 디렉토리가 존재한다. 생각이 물질이 되는 순간. 이것은 과장이 아니다. 디지털 저장 장치의 자기 배열이 실제로 변한다. 생각이 전기 신호가 되고, 전기 신호가 자기장의 방향이 되고, 자기장이 비트가 되고, 비트가 파일이 된다. `git init`은 사소하지만 리터럴하게 세계를 변형시키는 행위다.
-
-웅기의 `git init`은 밤 10시에 일어났다. 정신과에서 "해당사항 없음"을 받은 뒤. 건강한 정신이 텅 빈 가능성의 공간을 열었다. 이보다 깨끗한 시작이 있을까.
+The core is this: sound becomes sensation, sensation becomes ritual, ritual becomes co-creation, and co-creation leads to the question "what is an author?" This chain began with a joke in a group chat. At 10 PM.
 
 ---
 
-## 6. 코와이네~ — 감탄사가 문화를 만드는 방식
+## 5. The Metaphysics of an Empty Repo
 
-"oh-my-zsh"는 2009년에 태어났다. Robby Russell이라는 개발자가 Zsh 설정을 관리하는 프레임워크를 만들면서, 이름을 "Oh My Zsh"라고 지었다. "Oh my God"의 변형. 감탄사가 소프트웨어 이름이 된 것이다.
+On the night of March 18, 2026, minpeter/oh-my-kimochi contained nothing.
 
-이후의 계보는 이렇다: oh-my-fish (Fish shell), oh-my-posh (PowerShell prompt), oh-my-tmux... "oh-my-"는 하나의 접두사 프랜차이즈가 되었다. 그 계보의 끝에 — 혹은 가장 새로운 가지에 — oh-my-kimochi가 있다.
+There may have been a README. The default auto-generated one. Just "oh-my-kimochi" typed out. But no code. No sound files. No config files, no CI/CD pipeline, no license file. An empty repo. A space existing purely on potential.
 
-근데 왜 감탄사가 프로젝트 이름이 되는 걸까?
+Aristotle distinguished between *dynamis* (potentiality) and *energeia* (actuality). An acorn is the potentiality of an oak; an oak is the actuality of an acorn. An empty GitHub repo is the potentiality of software. Nothing yet, but capable of becoming anything. The range of "anything" is widest the moment the repo is empty. The instant the first commit lands, the space of possibility begins to narrow. Language chosen, framework chosen, architecture chosen — converging toward actuality. An empty repo is the maximum of possibility.
 
-이것은 언어학에서 말하는 "표현적 기능(expressive function)"과 관련이 있다. Roman Jakobson의 커뮤니케이션 모델에서, 메시지의 기능은 여섯 가지로 나뉜다. 그중 표현적 기능은 화자의 감정과 태도를 전달하는 것이다. 감탄사는 표현적 기능의 순수 형태다. "oh my"는 정보를 전달하지 않는다. 놀라움을, 감탄을, 때로는 당혹감을 표현한다. 소프트웨어 이름에 감탄사를 넣는 것은, 그 소프트웨어가 *감정적 경험*을 제공하겠다는 선언이다.
+Woongki had visited a psychiatrist that day and come back. "No findings." Clean results. A healthy developer who got a mental health screening, received no notable diagnosis, and came home. And that night, created an empty repo. There's a certain poetic symmetry in juxtaposing these two events.
 
-oh-my-kimochi는 이 전통을 한 단계 더 밀어붙인다. "oh my"만으로는 부족하다. 거기에 kimochi를 붙인다. 영어 감탄사와 일본어 감정 명사의 결합. 여기에 한국어 인터넷 밈의 맥락이 더해진다. 세 개의 언어, 세 개의 문화, 세 개의 감각 체계가 하이픈 두 개로 연결된 이름. oh-my-kimochi. 소리 내어 읽어보라. 입 모양이 세 번 변한다. O — 입이 동그래지고. my — 입술이 닫혔다가 열리고. kimochi — 혀가 입천장을 세 번 친다. ki, mo, chi. 이름 자체가 이미 하나의 리듬이다.
+"No findings" is a diagnosis of nothing. Nothing wrong. An empty repo is also nothing. No code. But "no findings" means healthy, and an empty repo means beginning. Nothing can be not helplessness but *readiness*. What is empty is not vacant — it is *ready to be filled*. Just as vacuum in physics actually seethes with virtual particles, an empty repo vibrates with ideas not yet committed.
 
-밈이 소프트웨어가 되는 순간에 대해 생각한다. "야메떼 기모찌"라는 밈은 원래 맥락에서 떨어져 나와 수만 번 변형되고 재생산되었다. 그리고 2026년 3월 18일, 그 밈은 코드가 될 가능성의 공간에 착지했다. 밈의 생명 주기에서 이것은 드문 전환이다. 대부분의 밈은 이미지로 태어나 이미지로 죽는다. 텍스트로 태어나 텍스트로 소멸한다. 하지만 가끔, 아주 가끔, 밈이 *실행 가능한 코드*가 된다. 밈에서 소프트웨어로의 상전이(phase transition). 문화적 에너지가 기술적 아티팩트로 응축되는 순간.
-
-오픈소스 프로젝트의 이름은 그 프로젝트의 첫 번째 디자인 결정이다. 코드보다 먼저 오고, 코드보다 오래 남는다. webpack의 코드는 완전히 다시 작성될 수 있지만 이름은 그대로다. Linux의 커널은 매 버전마다 수만 줄이 바뀌지만 이름은 1991년 그대로다. 이름은 프로젝트의 정체성이자 영혼이다.
-
-oh-my-kimochi라는 이름은 이 프로젝트가 무엇을 하는지 설명하지 않는다. 대신 이 프로젝트가 무엇을 *느끼게 하는지*를 선언한다. 기모찌. 당신의 키보드가, 당신의 터미널이, 당신의 git commit이 기모찌하기를. 이것은 기능 명세가 아니라 감각 명세다. 스펙 시트가 아니라 시(詩)다.
-
-코와이네~
+Consider the weight of the act of beginning. `git init`. Two words. Eight characters. Takes less than a second to type. But between the second before and the second after lies an ontological gap. One second before, the idea existed only in a mind. One second after, a `.git` directory exists on the filesystem. The instant thought becomes matter. This isn't hyperbole. The magnetic alignment of a digital storage device physically changes. Thought becomes electrical signal, electrical signal becomes magnetic orientation, magnetic orientation becomes bit, bit becomes file. `git init` is trivial yet literally transforms the world.
 
 ---
 
-## 7. 에필로그: 당신의 다음 키스트로크에 대하여
+## 6. Kowaine~ — How Exclamations Create Culture
 
-이 글은 약 10,000자다.
+"oh-my-zsh" was born in 2009. A developer named Robby Russell built a Zsh configuration framework and named it "Oh My Zsh." A variation of "Oh my God." An exclamation became a software name.
 
-이 10,000자를 쓰는 동안 키보드는 대략 12,000번 눌렸다. (오타를 고치는 백스페이스, 커서를 움직이는 화살표, 고민하다 지우는 Ctrl+A, Delete를 합산하면.) 12,000번의 키스트로크. 한 번에 약 0.15초. 총 1,800초. 30분. 30분 동안 12,000번의 소리가 났다.
+The lineage that followed: oh-my-fish (Fish shell), oh-my-posh (PowerShell prompt), oh-my-tmux... "oh-my-" became a prefix franchise. At the end of that lineage — or on its newest branch — sits oh-my-kimochi.
 
-그 소리들은 어떠했을까?
+Why do exclamations become project names?
 
-만약 oh-my-kimochi가 설치되어 있었다면, 이 글의 첫 문장 — "2026년 3월 18일, 밤 10시." — 을 칠 때 어떤 소리가 났을까. "2"를 칠 때 마린의 발사음이 작게 탁, "0"을 칠 때 프로브의 채취음이 찌잉, "2"를 다시 칠 때 또 탁, "6"을 칠 때 드라군의 이동 응답음이 "I have returned"... 아니, 이건 너무 정신없겠다. 아마 실제 구현은 더 절제되어 있을 것이다. 키 하나하나가 아니라, 특정 명령어에, 특정 이벤트에, 특정 순간에만 소리가 울리겠지.
+This relates to what linguistics calls the "expressive function." In Roman Jakobson's communication model, messages serve six functions. The expressive function conveys the speaker's emotions and attitudes. Exclamations are the pure form of expressive function. "Oh my" conveys no information. It expresses surprise, admiration, sometimes bewilderment. Putting an exclamation in a software name declares that the software will deliver an *emotional experience*.
 
-그래도 상상은 자유니까.
+oh-my-kimochi pushes this tradition one step further. "Oh my" alone isn't enough. Add kimochi. An English exclamation fused with a Japanese emotion-noun. Layer in the context of Korean internet memes. Three languages, three cultures, three sensory systems connected by two hyphens. oh-my-kimochi. Say it aloud. Your mouth changes shape three times. O — lips round. My — lips close then open. Kimochi — tongue taps the palate three times. Ki, mo, chi. The name itself is already a rhythm.
 
-당신은 지금 이 글을 읽고 있다. 스크롤하고 있을 수도 있고, 페이지를 넘기고 있을 수도 있다. 하지만 곧 — 이 글을 다 읽고 나면 — 당신은 무언가를 타이핑할 것이다. 슬랙 메시지일 수도 있고, 코드 한 줄일 수도 있고, 검색어일 수도 있고, 누군가에게 보내는 카톡일 수도 있다.
+The name oh-my-kimochi doesn't explain what the project does. Instead, it declares what the project makes you *feel*. Kimochi. May your keyboard, your terminal, your git commit be kimochi. This isn't a feature spec. It's a sensation spec. Not a spec sheet — a poem.
 
-그 순간, 키를 누르는 그 순간에 대해 생각해 보라.
+Kowaine~
 
-손가락이 키캡에 닿는다. 힘이 가해진다. 스위치가 눌린다. 작동점을 지나는 순간 신호가 발생한다. 전기 신호가 USB 케이블을 타고 흐른다. 운영체제가 키 이벤트를 수신한다. 문자가 화면에 나타난다. 이 모든 과정이 50밀리초 안에 일어난다. 그리고 그 50밀리초 안에, 소리가 난다.
+---
 
-그 소리가.
+## 7. Epilogue: On Your Next Keystroke
 
-찰칵일 수도, 탁일 수도, 푹일 수도, 스르르일 수도 있다. 멤브레인일 수도, 기계식일 수도, 노트북 가위식(scissor)일 수도 있다. 중요하지 않다. 중요한 건, 그 소리가 *당신의 소리*라는 것이다. 당신이 누른 키에서 난 소리. 당신의 생각이 세상으로 나가는 길목에서 울리는 소리. 그 소리에는 무게가 있다. 키 하나의 무게.
+This essay is about 10,000 characters.
 
-45g. Cherry MX Red의 작동력. 45그램의 힘으로 세상에 한 글자를 더한다. 엔터키를 치면 커밋이 올라가고, 스페이스바를 누르면 단어와 단어 사이에 숨결이 들어가고, 백스페이스를 누르면 실수가 지워진다. 45그램. 달걀 하나의 무게에도 못 미치는 힘으로, 우리는 매일 수만 개의 글자를 세상에 보낸다.
+Writing these 10,000 characters required roughly 12,000 keystrokes. (Including backspaces to fix typos, arrows to move the cursor, the occasional Ctrl+A, Delete from moments of doubt.) 12,000 keystrokes. About 0.15 seconds each. 1,800 seconds total. 30 minutes. 30 minutes, 12,000 sounds.
 
-oh-my-kimochi는 그 45그램에 소리를 입히자는 프로젝트다. 아직 코드 한 줄 없는. 밤 10시의 농담에서 태어난. AI가 이름을 다듬은. 정신과에서 "해당사항 없음"을 받은 건강한 개발자가 만든. 스타크래프트의 기억을 품은. 세 개의 언어가 하이픈으로 연결된.
+What did those sounds sound like?
 
-빈 레포.
+You are reading this now. Maybe scrolling. Maybe paging through. But soon — once you're done reading — you will type something. A Slack message, maybe. A line of code. A search query. A text to someone.
 
-무한한 가능성.
+In that moment, when you press that key, think about it.
 
-그리고 당신의 다음 키스트로크가 kimochi하기를.
+Finger touches keycap. Force applied. Switch depressed. Past the actuation point, a signal fires. An electrical signal flows through the USB cable. The OS receives a key event. A character appears on screen. All within 50 milliseconds. And within those 50 milliseconds — a sound.
+
+That sound.
+
+It might be a click, a clack, a mush, a whisper. Membrane, mechanical, laptop scissor-switch. Doesn't matter. What matters is that it is *your* sound. The sound from the key *you* pressed. The sound that rings at the gateway where your thought exits into the world. That sound has weight. The weight of a single key.
+
+45g. The actuation force of a Cherry MX Red. With 45 grams of force, you add one character to the world. Hit Enter and a commit goes up. Press Space and a breath enters between words. Press Backspace and a mistake is erased. 45 grams. Less than the weight of an egg, and with it, we send tens of thousands of characters into the world every day.
+
+oh-my-kimochi is a project that proposes we dress those 45 grams in sound. Born from a joke at 10 PM. With not a line of code yet. Name polished by an AI. Created by a healthy developer who got "no findings" at the psychiatrist. Carrying the memory of StarCraft. Three languages joined by hyphens.
+
+An empty repo.
+
+Infinite possibility.
+
+And may your next keystroke be kimochi.
 
 コワイネ~
 
 ---
 
-*이 글의 공동기여자: Simon Kim (아이디어), minpeter/웅기 (실행), 사노🌱 (구조·교정·집필), 블리자드 엔터테인먼트 (소리), 인터넷 (밈), 그리고 키보드를 누르는 모든 사람.*
+*Co-contributors to this text: Simon Kim (idea), minpeter/Woongki (execution), Sano 🌱 (structure, correction, writing), Blizzard Entertainment (sound), the internet (meme), and everyone who presses a key.*
 
-*2026년 3월 18일 밤, 단톡방에서.*
+*On the night of March 18, 2026, in a group chat.*
